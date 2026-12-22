@@ -1,0 +1,44 @@
+▶ group call mesh
+  ✖ connects every participant to every other one, and each hears each (60066.232528ms)
+  ✖ stops sending audio when muted (6017.288739ms)
+  ✖ drops a participant who leaves (20030.854801ms)
+✖ group call mesh (88105.914201ms)
+ℹ tests 3
+ℹ suites 1
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 88628.301465
+
+✖ failing tests:
+
+test at test/group.test.js:40:3
+✖ connects every participant to every other one, and each hears each (60066.232528ms)
+  Error: timeout: everyone hears everyone: {}
+      at waitUntil (./base/test/group.test.js:26:9)
+      at async TestContext.<anonymous> (./base/test/group.test.js:44:5)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1771:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3)
+
+test at test/group.test.js:51:3
+✖ stops sending audio when muted (6017.288739ms)
+  TypeError: Cannot read properties of undefined (reading 'bands')
+      at ./base/test/group.test.js:54:83
+      at Array.every (<anonymous>)
+      at silent (./base/test/group.test.js:54:51)
+      at waitUntil (./base/test/group.test.js:23:9)
+      at TestContext.<anonymous> (./base/test/group.test.js:55:11)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:897:7)
+
+test at test/group.test.js:61:3
+✖ drops a participant who leaves (20030.854801ms)
+  Error: timeout: PC-4 dropped: {"PC-1":{},"PC-2":{},"PC-3":{},"PC-4":{}}
+      at waitUntil (./base/test/group.test.js:26:9)
+      at async TestContext.<anonymous> (./base/test/group.test.js:64:5)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:897:7)

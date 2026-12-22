@@ -1,0 +1,48 @@
+cancel {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":[]}
+start {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":["x"]}
+accept {"start":"ok","result":{"type":"error","message":"groupPeerAccept: local test offer failure"},"count":0,"events":["x"]}
+base exit=0
+cancel {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":[]}
+start {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":[]}
+start Expected values to be strictly deep-equal:
++ actual - expected
+
++ []
+- [
+-   'x'
+- ]
+
+accept {"start":"ok","result":{"type":"error","message":"groupPeerAccept: local test offer failure"},"count":0,"events":[]}
+accept Expected values to be strictly deep-equal:
++ actual - expected
+
++ []
+- [
+-   'x'
+- ]
+
+check exit=1
+cancel {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":[]}
+start {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":["x"]}
+accept {"start":"ok","result":{"type":"error","message":"groupPeerAccept: local test offer failure"},"count":0,"events":["x"]}
+base exit=0
+cancel {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":[]}
+start {"start":"ok","result":{"type":"error","message":"groupPeerStart: local test offer failure"},"count":0,"events":[]}
+start Expected values to be strictly deep-equal:
++ actual - expected
+
++ []
+- [
+-   'x'
+- ]
+
+accept {"start":"ok","result":{"type":"error","message":"groupPeerAccept: local test offer failure"},"count":0,"events":[]}
+accept Expected values to be strictly deep-equal:
++ actual - expected
+
++ []
+- [
+-   'x'
+- ]
+
+check exit=1

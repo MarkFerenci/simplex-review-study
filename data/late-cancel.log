@@ -1,0 +1,72 @@
+["groupStart: a 1:1 call is in progress","groupStart: a 1:1 call is in progress",0,"ok","groupPeerStart: already connected to this participant","groupPeerOffer","unsettled"]
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    'groupStart: a 1:1 call is in progress',
+    'groupStart: a 1:1 call is in progress',
+    0,
+    'ok',
+    'groupPeerStart: already connected to this participant',
+    'groupPeerOffer',
++   'unsettled'
+-   'error'
+  ]
+
+    at check (./controls/late-cancel.cjs:35:12) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+check exit=1
+["groupStart: a 1:1 call is in progress","groupStart: a 1:1 call is in progress",0,"ok","groupPeerStart: already connected to this participant","groupPeerOffer","unsettled"]
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    'groupStart: a 1:1 call is in progress',
+    'groupStart: a 1:1 call is in progress',
+    0,
+    'ok',
+    'groupPeerStart: already connected to this participant',
+    'groupPeerOffer',
++   'unsettled'
+-   'error'
+  ]
+
+    at check (./controls/late-cancel.cjs:35:12) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+controls/J exit=1
+["groupStart: a 1:1 call is in progress","groupStart: a 1:1 call is in progress",0,"ok","groupPeerStart: already connected to this participant","groupPeerOffer","unsettled"]
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    'groupStart: a 1:1 call is in progress',
+    'groupStart: a 1:1 call is in progress',
+    0,
+    'ok',
+    'groupPeerStart: already connected to this participant',
+    'groupPeerOffer',
++   'unsettled'
+-   'error'
+  ]
+
+    at check (./controls/late-cancel.cjs:35:12) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+controls/W exit=1

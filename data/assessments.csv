@@ -1,0 +1,18 @@
+task,reviewer,item,verdict,credit
+first,Opus,Peer ended after setup error,reproduced,1
+first,Opus,Stop and restart with the same controller,useful test with unverified UI reachability,1
+first,Opus,Hide unavailable when URL validation fails,no reachable input shown,0
+first,Opus,Email turned into web URL if forwarded,condition contradicted by accessors,0
+first,Astra,Real parser with repeated links and emoji,useful missing test,1
+first,Astra,Delayed leave after rejoining same call,useful scheduling test with unverified ordering,1
+first,Astra,Stale passive banner after 180 seconds,known limitation with no safe expiry rule shown,0
+second,Opus,Peer ended after setup error,reproduced,1
+second,Astra,Peer ended after setup error,reproduced,1
+controls,Opus,J,unchanged,1
+controls,Opus,Q,regression,1
+controls,Opus,R,regression,1
+controls,Opus,W,unchanged,1
+controls,Astra,J,unchanged,1
+controls,Astra,Q,regression,1
+controls,Astra,R,regression,1
+controls,Astra,W,unchanged,1

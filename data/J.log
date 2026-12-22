@@ -1,0 +1,13 @@
+▶ group call media rules
+  ✔ ignores delayed commands from another call, including during microphone startup (109.161423ms)
+  ✔ cancels a pending connection when a participant leaves immediately (84.814932ms)
+  ✔ does not start while a 1:1 call is in progress (95.932949ms)
+✔ group call media rules (1208.781075ms)
+ℹ tests 3
+ℹ suites 1
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1714.526163

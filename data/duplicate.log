@@ -1,0 +1,6 @@
+["groupStart: a 1:1 call is in progress","groupStart: a 1:1 call is in progress",0,"ok","groupPeerStart: already connected to this participant","groupPeerOffer"]
+check exit=0
+["groupStart: a 1:1 call is in progress","groupStart: a 1:1 call is in progress",0,"ok","groupPeerStart: already connected to this participant","groupPeerOffer"]
+controls/J exit=0
+["groupStart: a 1:1 call is in progress","groupStart: a 1:1 call is in progress",0,"ok","groupPeerStart: already connected to this participant","groupPeerOffer"]
+controls/W exit=0
